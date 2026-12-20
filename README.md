@@ -1,14 +1,14 @@
 # 不知第几回的婚礼 · 何度目かの式
 
-**[点击下载简体中文补丁 v1.2.2 Beta（16.6 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.2-beta.zip)**　·　[Steam 原作](https://store.steampowered.com/app/4485940/)　·　[校验文件](./WeddingCN-1.2.2-beta.sha256.txt)
+**[点击下载简体中文补丁 v1.2.3 Beta（16.6 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.3-beta.zip)**　·　[Steam 原作](https://store.steampowered.com/app/4485940/)　·　[校验文件](./WeddingCN-1.2.3-beta.sha256.txt)
 
 RaineIris 的免费非官方汉化，使用 AI 辅助翻译与校对。覆盖五章正文、选项、记忆提示和主要界面，保留原作敬称及日式语气。仅提供差分补丁，需要 Steam 正版 Windows 版（制作基准 Build 22780117）。
 
-本次更新保留中文标题字形，调整渐变和高光，修订 15 处文本。旧存档中的历史回看可能仍显示原译。
+**1.2.3 Beta** 放大中文主对话框的正文，按可用宽度重新断行，较长的对白自动缩小。保留原有回看记录。已在本机副本测试升级和还原，尚未在掌机上实测画面。如需恢复旧字号，请先用新版还原，再装 [1.2.2 Beta](./WeddingCN-1.2.2-beta.zip)。
 
 ## 安装前
 
-点击上方下载链接，**完整解压**。请预留 3 GB，备份存档，退出游戏。从 1.2.1 升级时可直接运行新版安装程序，旧的 WeddingCN 文件夹可先改名留存。其他版本如校验不通过，请先用对应旧版还原。
+点击上方下载链接，**完整解压**。请预留 3 GB，备份存档，退出游戏。从 1.2.1 或 1.2.2 升级时可直接运行新版安装程序，旧的 WeddingCN 文件夹可先改名留存。其他版本如校验不通过，请先用对应旧版还原。
 
 Steam 库 → 游戏齿轮 → 管理 → 浏览本地文件。将解压后的整个 `WeddingCN` 文件夹复制进去，与原来的 `Wedding` 文件夹并排。
 
@@ -45,4 +45,4 @@ Steam 打开的目录
 原作权利归各权利人所有。Deck 使用霞鹜文楷的修改子集 RainDeckKai，许可见包内 files/OFL.txt。
 
 **ZIP SHA-256**  
-`0b2cfb4c68b5954fd34f57f686453eb11e449b023802d0593f25df066da92a16`
+`88a6412f364dc971aaeb3894613b5da3f017420d47c7a20374cfcf512c2dbe83`
