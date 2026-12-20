@@ -1,12 +1,14 @@
 # 不知第几回的婚礼 · 何度目かの式
 
-**[点击下载简体中文补丁 v1.2.1 Beta（16.6 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.1-beta.zip)**　·　[Steam 原作](https://store.steampowered.com/app/4485940/)　·　[校验文件](./WeddingCN-1.2.1-beta.sha256.txt)
+**[点击下载简体中文补丁 v1.2.2 Beta（16.6 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.2-beta.zip)**　·　[Steam 原作](https://store.steampowered.com/app/4485940/)　·　[校验文件](./WeddingCN-1.2.2-beta.sha256.txt)
 
 RaineIris 的免费非官方汉化，使用 AI 辅助翻译与校对。覆盖五章正文、选项、记忆提示和主要界面，保留原作敬称及日式语气。仅提供差分补丁，需要 Steam 正版 Windows 版（制作基准 Build 22780117）。
 
+本次更新保留中文标题字形，调整渐变和高光，修订 15 处文本。旧存档中的历史回看可能仍显示原译。
+
 ## 安装前
 
-点击上方下载链接，**完整解压**。请预留 3 GB，备份存档，退出游戏。装过其他版本请先用旧版还原。
+点击上方下载链接，**完整解压**。请预留 3 GB，备份存档，退出游戏。从 1.2.1 升级时可直接运行新版安装程序，旧的 WeddingCN 文件夹可先改名留存。其他版本如校验不通过，请先用对应旧版还原。
 
 Steam 库 → 游戏齿轮 → 管理 → 浏览本地文件。将解压后的整个 `WeddingCN` 文件夹复制进去，与原来的 `Wedding` 文件夹并排。
 
@@ -30,7 +32,7 @@ Steam 打开的目录
 
 ### Steam Deck · 实验支持
 
-先用 Proton 启动一次游戏，再完全退出。在桌面模式进入 WeddingCN，空白处按 L2，选择「在此处打开终端」。Steam + X 可呼出键盘。
+先用 Proton 启动一次游戏，再完全退出。在桌面模式完整解压后，直接进入下载目录里的 WeddingCN（脚本自动查找 Steam 库，如找不到再按上图放置），空白处按 L2，选择「在此处打开终端」。Steam + X 可呼出键盘。
 
 安装并添加字体用 `python3 install.py`，还原用 `python3 install.py restore`。无需 sudo。建议保持中文，切换工具在 Proton 下尚未验证。
 
@@ -43,4 +45,4 @@ Steam 打开的目录
 原作权利归各权利人所有。Deck 使用霞鹜文楷的修改子集 RainDeckKai，许可见包内 files/OFL.txt。
 
 **ZIP SHA-256**  
-`13b28f0ccea7756f479098deb89d5731e031259f985a0c7a0ff5960e0f0590dc`
+`0b2cfb4c68b5954fd34f57f686453eb11e449b023802d0593f25df066da92a16`
