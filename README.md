@@ -1,8 +1,12 @@
 # 不知第几回的婚礼 · 何度目かの式
 
-**[点击下载简体中文补丁 v1.2.10 Beta（9.7 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.10-beta.zip)**　·　[Steam 原作](https://store.steampowered.com/app/4485940/)　·　[校验文件](./WeddingCN-1.2.10-beta.sha256.txt)
+**[点击下载简体中文补丁 v1.2.12 Beta（9.7 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.12-beta.zip)**　·　[Steam 原作](https://store.steampowered.com/app/4485940/)　·　[校验文件](./WeddingCN-1.2.12-beta.sha256.txt)
 
 RaineIris 的免费非官方汉化，使用 AI 辅助翻译与校对。覆盖五章正文、选项、记忆提示和主要界面，保留原作敬称及日式语气。仅提供差分补丁，需要 Steam 正版 Windows 版（制作基准 Build 22780117）。
+
+**1.2.12 Beta** 补译章节过场的「待续」，润色一处对白。Windows 与 Steam Deck 安装器会在写入前校验 13 个配套文件。请保留完整的补丁文件夹，方便日后还原。
+
+[下载旧版 1.2.10 Beta](./WeddingCN-1.2.10-beta.zip) · [旧版校验文件](./WeddingCN-1.2.10-beta.sha256.txt)
 
 **1.2.10 Beta** 修复 1.2.4 起部分界面图片的数据偏移。「记忆」按钮普通和选中状态恢复到 1.2.2 的图像，保留新版地图与文字排版。Windows 与模拟 Steam Deck 安装后均已核对 182 张图片，掌机实机效果待确认。
 
@@ -20,7 +24,7 @@ RaineIris 的免费非官方汉化，使用 AI 辅助翻译与校对。覆盖五
 
 ## 安装前
 
-点击上方下载链接，**完整解压**。请预留 3 GB，备份存档，退出游戏。从 1.2.1 至 1.2.9 升级时可直接运行新版安装程序，旧的 WeddingCN 文件夹可先改名留存。其他版本如校验不通过，请先用对应旧版还原。
+点击上方下载链接，**完整解压**。请预留 3 GB，备份存档，退出游戏。从 1.2.1 至 1.2.11 升级时可直接运行新版安装程序，旧的 WeddingCN 文件夹可先改名留存。其他版本如校验不通过，请先用对应旧版还原。
 
 Steam 库 → 游戏齿轮 → 管理 → 浏览本地文件。将解压后的整个 `WeddingCN` 文件夹复制进去，与原来的 `Wedding` 文件夹并排。
 
