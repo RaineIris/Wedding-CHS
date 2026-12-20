@@ -1,18 +1,20 @@
 # 不知第几回的婚礼 · 何度目かの式
 
-**[点击下载简体中文补丁 v1.2.5 Beta（16.6 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.5-beta.zip)**　·　[Steam 原作](https://store.steampowered.com/app/4485940/)　·　[校验文件](./WeddingCN-1.2.5-beta.sha256.txt)
+**[点击下载简体中文补丁 v1.2.6 Beta（16.6 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.6-beta.zip)**　·　[Steam 原作](https://store.steampowered.com/app/4485940/)　·　[校验文件](./WeddingCN-1.2.6-beta.sha256.txt)
 
 RaineIris 的免费非官方汉化，使用 AI 辅助翻译与校对。覆盖五章正文、选项、记忆提示和主要界面，保留原作敬称及日式语气。仅提供差分补丁，需要 Steam 正版 Windows 版（制作基准 Build 22780117）。
+
+**1.2.6 Beta** 主对话框正文与姓名恢复原版 44 号字，保留中文回看的分行，回看仍为 36 号字。喜欢大字的玩家可以继续使用 [1.2.5 Beta](./WeddingCN-1.2.5-beta.zip)。从新版退回旧版前，请先用新版还原。
 
 **1.2.5 Beta** 调整地图高亮和普通标签的覆盖范围，定位图标与文字改为并排显示。回看姓名和正文恢复到原版 36 号字，保留主对话框大字。
 
 **1.2.4 Beta** 补齐地图未选中时的中文地名，把「当前位置」移到花形标记上方，修正界面图片对齐。
 
-**1.2.3 Beta** 放大中文主对话框的正文，按可用宽度重新断行，较长的对白自动缩小。保留原有回看记录。已在本机副本测试升级和还原，尚未在掌机上实测画面。如需恢复旧字号，请先用新版还原，再装 [1.2.2 Beta](./WeddingCN-1.2.2-beta.zip)。
+**1.2.3 Beta** 放大中文主对话框的正文，按可用宽度重新断行，较长的对白自动缩小。保留原有回看记录。已在本机副本测试升级和还原，尚未在掌机上实测画面。
 
 ## 安装前
 
-点击上方下载链接，**完整解压**。请预留 3 GB，备份存档，退出游戏。从 1.2.1 至 1.2.4 升级时可直接运行新版安装程序，旧的 WeddingCN 文件夹可先改名留存。其他版本如校验不通过，请先用对应旧版还原。
+点击上方下载链接，**完整解压**。请预留 3 GB，备份存档，退出游戏。从 1.2.1 至 1.2.5 升级时可直接运行新版安装程序，旧的 WeddingCN 文件夹可先改名留存。其他版本如校验不通过，请先用对应旧版还原。
 
 Steam 库 → 游戏齿轮 → 管理 → 浏览本地文件。将解压后的整个 `WeddingCN` 文件夹复制进去，与原来的 `Wedding` 文件夹并排。
 
@@ -49,4 +51,4 @@ Steam 打开的目录
 原作权利归各权利人所有。Deck 使用霞鹜文楷的修改子集 RainDeckKai，许可见包内 files/OFL.txt。
 
 **ZIP SHA-256**  
-`28f886d39f384b4fdbdd949278e9d20da80ede876921b0c78a11b98bea3ccfe5`
+`5fcaac5d26b8794bbc9f000362e48ea125e2cbc00ffbe99e200e620583680c23`
