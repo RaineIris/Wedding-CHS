@@ -27,7 +27,7 @@ python3 install.py
 <details>
 <summary>更新、切换语言与卸载</summary>
 
-- **更新**　已安装 1.2.1 或更高版本的补丁，可直接更新，无需卸载。退出游戏，把旧的 `WeddingCN` 文件夹改名留存，再按上方步骤安装最新版。
+- **更新**　从本项目下载的旧版补丁均可直接更新，无需卸载。退出游戏，把旧的 `WeddingCN` 文件夹改名留存，再按上方步骤安装最新版。
 - **切换语言**　Windows 在游戏设置中点击「语言」或按 L，保存进度后退出并重启。Deck 上的切换功能尚未验证，建议用还原命令切回日文。
 - **卸载**　退出游戏，在 `WeddingCN` 中双击 `Restore.cmd`（Windows），或在该目录的终端运行 `python3 install.py restore`（Deck）。请保留原版备份。
 
