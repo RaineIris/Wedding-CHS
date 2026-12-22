@@ -1,8 +1,10 @@
 # 《不知第几回的婚礼》简体中文补丁
 
-**[下载 v1.2.18 Beta（ZIP · 9.7 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.18-beta.zip)**　·　[Steam 原作《何度目かの式》](https://store.steampowered.com/app/4485940/)　·　[SHA-256 校验](./WeddingCN-1.2.18-beta.sha256.txt)
+**[下载 v1.2.18（ZIP · 9.7 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.18-beta.zip)**　·　[Steam 原作《何度目かの式》](https://store.steampowered.com/app/4485940/)　·　[SHA-256 校验](./WeddingCN-1.2.18-beta.sha256.txt)
 
-Windows 和 Steam Deck 共用一个安装包。首次安装和更新都点上方链接，完整解压后再操作。
+**v1.2.18 已完成主线通关校对。** 已安装这一版的玩家无需重新下载。
+
+Windows 和 Steam Deck 共用一个安装包，请完整解压后再安装。
 
 这是 RaineIris 制作的免费非官方汉化，使用 AI 辅助翻译与校对，涵盖五章正文、选项、记忆提示和主要界面。仅提供差分补丁，不含游戏本体。
 
@@ -48,7 +50,7 @@ python3 install.py
 
 Deck 找不到游戏时，请按 Windows 第 1、2 步放置文件夹，再运行安装命令。若提示 `Mismatch`，请核对游戏版本和目录，勿强制覆盖。安装程序未签名，包内附 `Setup.cs` 和《先读我.txt》。
 
-尚未完成全路线测试，个别图片可能保留日文。[反馈问题](https://github.com/RaineIris/Wedding-CHS/issues)时请附系统、游戏 Build 和补丁版本。标题请勿剧透，涉及剧情的内容请折叠，截图请遮住个人信息。
+部分支线和坏结局尚未实测，个别图片可能保留日文。[反馈问题](https://github.com/RaineIris/Wedding-CHS/issues)时请附系统、游戏 Build 和补丁版本。标题请勿剧透，涉及剧情的内容请折叠，截图请遮住个人信息。
 
 </details>
 
