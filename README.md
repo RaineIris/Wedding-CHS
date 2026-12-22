@@ -1,6 +1,6 @@
 # 《不知第几回的婚礼》简体中文补丁
 
-**[下载 v1.2.14 Beta（ZIP · 9.7 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.14-beta.zip)**　·　[Steam 原作《何度目かの式》](https://store.steampowered.com/app/4485940/)　·　[SHA-256 校验](./WeddingCN-1.2.14-beta.sha256.txt)
+**[下载 v1.2.15 Beta（ZIP · 9.7 MiB）](https://github.com/RaineIris/Wedding-CHS/raw/refs/heads/main/WeddingCN-1.2.15-beta.zip)**　·　[Steam 原作《何度目かの式》](https://store.steampowered.com/app/4485940/)　·　[SHA-256 校验](./WeddingCN-1.2.15-beta.sha256.txt)
 
 Windows 和 Steam Deck 共用一个安装包。首次安装和更新都点上方链接，完整解压后再操作。
 
